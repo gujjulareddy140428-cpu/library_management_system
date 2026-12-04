@@ -1,0 +1,14 @@
+# Local servers, database records, logs, and backups
+.runtime/
+nbproject/private/
+build/
+dist/
+*.log
+*.pid
+*.class
+*~
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

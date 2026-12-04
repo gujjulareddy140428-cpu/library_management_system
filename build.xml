@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="library" default="default" basedir=".">
+    <description>Builds, tests, and runs the project library.</description>
+    <import file="nbproject/build-impl.xml"/>
+    <target name="-pre-run-deploy">
+        <echo message="Starting the library database for the NetBeans run..."/>
+        <exec executable="powershell.exe" dir="${basedir}" failonerror="true">
+            <arg value="-NoProfile"/>
+            <arg value="-ExecutionPolicy"/>
+            <arg value="Bypass"/>
+            <arg value="-File"/>
+            <arg file="project.ps1"/>
+            <arg value="-Action"/>
+            <arg value="Database"/>
+        </exec>
+    </target>
+</project>
