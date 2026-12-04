@@ -24,7 +24,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><%= Text.esc(pageTitle) %> � Library</title>
+    <title><%= Text.esc(pageTitle) %> · Library</title>
     <link rel="stylesheet" href="<%= ctx %>/css/style.css">
 </head>
 <body>

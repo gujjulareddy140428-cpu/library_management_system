@@ -37,7 +37,7 @@
             <option value="">Select a book</option>
             <% for (Book book : books) { %>
                 <option value="<%= book.getId() %>" <%= selectedBook.equals(String.valueOf(book.getId())) ? "selected" : "" %>>
-                    <%= Text.esc(book.getTitle()) %> - <%= Text.esc(book.getAuthor()) %> (<%= book.getAvailableCopies() %> left)
+                    <%= Text.esc(book.getTitle()) %> — <%= Text.esc(book.getAuthor()) %> (<%= book.getAvailableCopies() %> left)
                 </option>
             <% } %>
         </select>
